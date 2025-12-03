@@ -1,0 +1,15 @@
+{
+  "name": "ai-la-trieu-phu-buzzer-server",
+  "version": "1.0.0",
+  "description": "Server for Ai La Trieu Phu Buzzer Game with Trivia API and WebSockets",
+  "main": "server_game.js",
+  "scripts": {
+    "start": "node server_game.js"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.1",
+    "ws": "^8.16.0"
+  },
+  "author": "Phan Van Duong",
+  "license": "ISC"
+}
